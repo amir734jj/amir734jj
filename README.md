@@ -1,8 +1,9 @@
 ### Hi there 👋
 
 - 🔭 I’m ~~currently working~~ finished [my PhD thesis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rYO_XfQAAAAJ&citation_for_view=rYO_XfQAAAAJ:2osOgNQ5qMEC)
-- 💬 Ask me about Monads, Parser combinators and C#
-- 🤔 I’m looking for help in finding memory leak in my Stream-Ripper library 
+- 💬 ~~Ask me about Monads, Parser combinators and C#~~
+- 🤔 ~~I’m looking for help in finding memory leak in my Stream-Ripper library~~
+- I am learning AOT C# and Rust
 - ⚡ Fun fact: I was born in "Gorgan, Iran"
 - 📫 How to reach me: https://linkedin.com/in/hesamian / amir@hesamian.com
 
